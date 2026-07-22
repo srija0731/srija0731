@@ -29,9 +29,7 @@ class Developer {
         "Python"
     };
 
-    String[] technologies = {
-        "Spring Boot",
-        "React",
+    String[] technologies = {,
         "Node.js",
         "MySQL",
         "MongoDB"
@@ -69,7 +67,7 @@ class Developer {
 
 ### Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode"/>
 
 </div>
 
@@ -146,11 +144,11 @@ class Developer {
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://linkedin.com/in/dama-srija-b74755327/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:damasrija07@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
