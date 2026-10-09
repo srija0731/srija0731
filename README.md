@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,100:2563EB&text=SRIJA&fontColor=ffffff&fontSize=55&fontAlignY=38&animation=fadeIn"/>
 
-# 👋 Hi, I'm **Srija**
+# 👋 Hi, I'm **Srija Dama**
 
 ### 💙 Full Stack Developer | Java & Spring Boot | React | Problem Solver
 
